@@ -1,0 +1,17 @@
+{
+    "name": "AnatomyAR.Utilities",
+    "rootNamespace": "AnatomyAR.Utilities",
+    "references": [
+        "AnatomyAR.Data",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

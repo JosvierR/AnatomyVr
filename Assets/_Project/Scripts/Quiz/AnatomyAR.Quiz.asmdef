@@ -1,0 +1,17 @@
+{
+    "name": "AnatomyAR.Quiz",
+    "rootNamespace": "AnatomyAR.Quiz",
+    "references": [
+        "AnatomyAR.Core",
+        "AnatomyAR.Data"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

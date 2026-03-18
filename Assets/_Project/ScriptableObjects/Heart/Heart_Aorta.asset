@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00000000000000000000000000000000, type: 3}
+  m_Name: Heart_Aorta
+  m_EditorClassIdentifier: 
+  partId: aorta
+  displayName: Aorta
+  shortDescription: The largest artery, carrying oxygen-rich blood from the heart to the body.
+  longDescription: The aorta is the main and largest artery in the human body. It originates from the left ventricle and arches over the heart before descending through the chest and abdomen. The aorta distributes oxygenated blood to all parts of the body through its many branches.
+  highlightTargetName: Aorta
+  labelAnchorOffset: {x: 0, y: 0.03, z: 0}
+  narrationClip: {fileID: 0}
+  highlightColor: {r: 0.22, g: 0.83, b: 0.58, a: 1}

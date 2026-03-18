@@ -1,0 +1,22 @@
+{
+    "name": "AnatomyAR.AR",
+    "rootNamespace": "AnatomyAR.AR",
+    "references": [
+        "AnatomyAR.Core",
+        "AnatomyAR.Data",
+        "AnatomyAR.Anatomy",
+        "AnatomyAR.Quiz",
+        "AnatomyAR.Utilities",
+        "Unity.XR.ARFoundation",
+        "Unity.XR.ARSubsystems"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
