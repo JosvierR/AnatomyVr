@@ -1,0 +1,20 @@
+{
+    "name": "AnatomyAR.UI",
+    "rootNamespace": "AnatomyAR.UI",
+    "references": [
+        "AnatomyAR.Core",
+        "AnatomyAR.Data",
+        "AnatomyAR.Anatomy",
+        "AnatomyAR.Quiz",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

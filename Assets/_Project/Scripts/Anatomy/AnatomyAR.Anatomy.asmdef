@@ -1,0 +1,17 @@
+{
+    "name": "AnatomyAR.Anatomy",
+    "rootNamespace": "AnatomyAR.Anatomy",
+    "references": [
+        "AnatomyAR.Core",
+        "AnatomyAR.Data"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

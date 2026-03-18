@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00000000000000000000000000000000, type: 3}
+  m_Name: Heart_RightVentricle
+  m_EditorClassIdentifier: 
+  partId: right_ventricle
+  displayName: Right Ventricle
+  shortDescription: Pumps oxygen-poor blood to the lungs through the pulmonary artery.
+  longDescription: The right ventricle is the lower-right chamber of the heart. It receives deoxygenated blood from the right atrium and pumps it through the pulmonary valve into the pulmonary artery, sending it to the lungs to pick up oxygen.
+  highlightTargetName: RightVentricle
+  labelAnchorOffset: {x: 0, y: -0.01, z: 0}
+  narrationClip: {fileID: 0}
+  highlightColor: {r: 0.98, g: 0.73, b: 0.26, a: 1}
