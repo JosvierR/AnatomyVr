@@ -48,6 +48,11 @@ namespace AnatomyAR.UI
         private void BuildOrganCards()
         {
             if (organCardPrefab == null || organCardContainer == null) return;
+            if (availableOrgans == null) availableOrgans = new List<OrganData>();
+            if (availableOrgans.Count == 0)
+            {
+                availableOrgans.Add(DefaultOrganFactory.CreateFallbackHeartOrgan());
+            }
 
             foreach (GameObject card in _spawnedCards)
                 Destroy(card);

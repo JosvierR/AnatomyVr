@@ -1,4 +1,5 @@
 using AnatomyAR.Core;
+using AnatomyAR.Data;
 using UnityEngine;
 
 namespace AnatomyAR.AR
@@ -17,11 +18,17 @@ namespace AnatomyAR.AR
         private void Start()
         {
             var session = SessionContext.Instance;
-            if (session == null || session.SelectedOrgan == null)
+            if (session == null)
             {
-                Debug.LogError("[ARLearningScene] No organ selected. Returning home.");
-                SceneLoader.Instance.LoadScene(SceneLoader.SCENE_HOME);
-                return;
+                Debug.LogWarning("[ARLearningScene] Session context not found. Creating runtime fallback session.");
+                GameObject contextGO = new GameObject("SessionContext");
+                session = contextGO.AddComponent<SessionContext>();
+            }
+
+            if (session.SelectedOrgan == null)
+            {
+                Debug.LogWarning("[ARLearningScene] No selected organ found. Using fallback heart.");
+                session.SetSelectedOrgan(DefaultOrganFactory.CreateFallbackHeartOrgan());
             }
 
             organSpawner.SetOrgan(session.SelectedOrgan);

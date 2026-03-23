@@ -24,10 +24,10 @@ namespace AnatomyAR.Core
         /// <summary>Fired when the user switches to quiz mode.</summary>
         public static event Action OnEnterQuizRequested;
 
-        internal static void RaiseMarkerFound()     => OnMarkerFound?.Invoke();
-        internal static void RaiseMarkerLost()      => OnMarkerLost?.Invoke();
-        internal static void RaiseExitToHome()      => OnExitToHomeRequested?.Invoke();
-        internal static void RaiseEnterExplore()    => OnEnterExploreRequested?.Invoke();
-        internal static void RaiseEnterQuiz()       => OnEnterQuizRequested?.Invoke();
+        public static void RaiseMarkerFound()     => OnMarkerFound?.Invoke();
+        public static void RaiseMarkerLost()      => OnMarkerLost?.Invoke();
+        public static void RaiseExitToHome()      => OnExitToHomeRequested?.Invoke();
+        public static void RaiseEnterExplore()    => OnEnterExploreRequested?.Invoke();
+        public static void RaiseEnterQuiz()       => OnEnterQuizRequested?.Invoke();
     }
 }

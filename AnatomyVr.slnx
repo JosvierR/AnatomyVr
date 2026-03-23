@@ -1,0 +1,10 @@
+﻿<Solution>
+  <Project Path="AnatomyAR.UI.csproj" />
+  <Project Path="AnatomyAR.AR.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="AnatomyAR.Anatomy.csproj" />
+  <Project Path="AnatomyAR.Data.csproj" />
+  <Project Path="AnatomyAR.Quiz.csproj" />
+  <Project Path="AnatomyAR.Core.csproj" />
+  <Project Path="AnatomyAR.Utilities.csproj" />
+</Solution>

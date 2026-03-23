@@ -7,6 +7,8 @@
         "AnatomyAR.Anatomy",
         "AnatomyAR.Quiz",
         "AnatomyAR.Utilities",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
         "Unity.XR.ARFoundation",
         "Unity.XR.ARSubsystems"
     ],

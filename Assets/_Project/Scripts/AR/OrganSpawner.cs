@@ -14,6 +14,7 @@ namespace AnatomyAR.AR
     {
         [Header("Configuration")]
         [SerializeField] private float trackingLossFadeDelay = 1.5f;
+        [SerializeField] private bool spawnInEditorWithoutMarker = true;
 
         public event Action<GameObject> OnOrganSpawned;
         public event Action             OnOrganDespawned;
@@ -55,6 +56,13 @@ namespace AnatomyAR.AR
         {
             _organData = organ;
             _hasSpawned = false;
+
+#if UNITY_EDITOR
+            if (spawnInEditorWithoutMarker && _organData != null && _spawnedOrgan == null)
+            {
+                SpawnEditorPreviewOrgan();
+            }
+#endif
         }
 
         private void HandleMarkerFound(ARTrackedImage trackedImage)
@@ -89,11 +97,12 @@ namespace AnatomyAR.AR
         {
             if (_organData.organPrefab == null)
             {
-                Debug.LogError("[OrganSpawner] Organ prefab is null.");
-                return;
+                Debug.LogWarning("[OrganSpawner] Organ prefab is null. Using fallback generated heart.");
+                _organData.organPrefab = DefaultOrganFactory.CreateFallbackHeartPrefab();
             }
 
             _spawnedOrgan = Instantiate(_organData.organPrefab);
+            _spawnedOrgan.SetActive(true);
             AlignOrganToMarker(trackedImage);
 
             _hasSpawned = true;
@@ -102,6 +111,29 @@ namespace AnatomyAR.AR
             Debug.Log($"[OrganSpawner] Spawned: {_organData.displayName}");
             OnOrganSpawned?.Invoke(_spawnedOrgan);
         }
+
+#if UNITY_EDITOR
+        private void SpawnEditorPreviewOrgan()
+        {
+            if (_hasSpawned || _organData == null) return;
+
+            if (_organData.organPrefab == null)
+            {
+                _organData.organPrefab = DefaultOrganFactory.CreateFallbackHeartPrefab();
+            }
+
+            _spawnedOrgan = Instantiate(_organData.organPrefab);
+            _spawnedOrgan.SetActive(true);
+            _spawnedOrgan.transform.position = Vector3.zero;
+            _spawnedOrgan.transform.rotation = Quaternion.identity;
+            _spawnedOrgan.transform.localScale = Vector3.one * _organData.defaultScale;
+
+            _hasSpawned = true;
+            SetOrganTrackedAppearance(true);
+            Debug.Log("[OrganSpawner] Editor preview organ spawned without marker.");
+            OnOrganSpawned?.Invoke(_spawnedOrgan);
+        }
+#endif
 
         private void AlignOrganToMarker(ARTrackedImage trackedImage)
         {

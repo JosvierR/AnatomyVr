@@ -1,7 +1,9 @@
 {
     "name": "AnatomyAR.Core",
     "rootNamespace": "AnatomyAR.Core",
-    "references": [],
+    "references": [
+        "AnatomyAR.Data"
+    ],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
